@@ -1,0 +1,40 @@
+
+AMAZON CUSTOMER SENTIMENT ANALYSIS - KEY INSIGHTS
+=================================================
+Reviews analysed : 30,000
+Date range       : 2000-02-26 to 2012-10-26
+
+1. SENTIMENT SPLIT
+   Positive: 87.47%
+   Neutral : 2.25%
+   Negative: 10.28%
+
+2. RATINGS vs SENTIMENT
+   VADER agrees with star-based labels 79.7% of the time.
+   2,382 low-rated reviews (1-2 stars) have positive text.
+   968 high-rated reviews (4-5 stars) have negative text.
+   These mismatches often come from sarcasm or mixed reviews.
+
+3. WHAT CUSTOMERS COMPLAIN ABOUT
+   Words most specific to negative reviews:
+   disappointed, bad, problem, money, bitter, nothing, maybe, item, away, company, reviews, boxes
+   Most frequent words overall in negative reviews:
+   not, like, product, taste, coffee, flavor, good, food, bad, buy
+
+4. WHAT CUSTOMERS LOVE
+   Words most specific to positive reviews:
+   perfect, dessert, friends, amazing, awesome, crust, lover, subscribe, fantastic, easy, favorite, perfectly
+   Most frequent words overall in positive reviews:
+   not, like, good, great, taste, product, flavor, coffee, tea, love
+
+5. ML MODEL
+   Logistic Regression accuracy: 78.5%
+   Words linked to negative reviews: awful, worst, terrible, disappointed, horrible, waste, shame, disgusting, threw, not
+
+6. RECOMMENDATIONS
+   - Investigate products with the lowest average sentiment (see
+     product_sentiment_summary.csv) and fix the issues customers name.
+   - Act on the recurring negative themes above (e.g. bad taste, wasted
+     money, product thrown away, disappointment with quality).
+   - Promote strengths customers praise (the top positive words) in listings.
+   - Monitor the sentiment trend over time to catch quality drops early.

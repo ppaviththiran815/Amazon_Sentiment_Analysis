@@ -1,0 +1,6 @@
+# dataset is ~300 MB, too big for GitHub (download from Kaggle)
+data/Reviews.csv
+Reviews.csv
+__pycache__/
+*.pyc
+.venv/
